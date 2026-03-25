@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:iron_golem_spawn_egg": 1,
+      "workmod:dimensional_blade": 7
+    },
+    "minecraft:picked_up": {
+      "workmod:dimensional_blade": 1
+    },
+    "minecraft:killed": {
+      "minecraft:mannequin": 1,
+      "minecraft:iron_golem": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 3580,
+      "minecraft:walk_one_cm": 1533,
+      "minecraft:leave_game": 2,
+      "minecraft:mob_kills": 2,
+      "minecraft:play_time": 3580,
+      "minecraft:damage_dealt": 1090,
+      "minecraft:jump": 16,
+      "minecraft:time_since_death": 3580,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 1373,
+      "minecraft:total_world_time": 4164,
+      "minecraft:fly_one_cm": 4527,
+      "minecraft:sneak_time": 42
+    },
+    "minecraft:dropped": {
+      "workmod:dimensional_blade": 1
+    }
+  },
+  "DataVersion": 4671
+}

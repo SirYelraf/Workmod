@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_deepslate_pink_garnet_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "workmod:deepslate_pink_garnet_ore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "workmod:pink_garnet_from_smelting_deepslate_pink_garnet_ore"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_deepslate_pink_garnet_ore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "workmod:pink_garnet_from_smelting_deepslate_pink_garnet_ore"
+    ]
+  }
+}

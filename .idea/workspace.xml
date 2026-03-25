@@ -1,0 +1,919 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5645824b-d8a2-4c85-94f5-a0be4d1fd047" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules/Workmod.main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules/Workmod.test.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/runConfigurations/Data_Generation.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/runConfigurations/Minecraft_Client.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/runConfigurations/Minecraft_Server.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LICENSE.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Workmod_client.launch" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Workmod_datagen.launch" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Workmod_server.launch" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradle.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/.fabric/processedMods/mixinextras-0.5.0-1f6627383f457848.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/.fabric/remappedJars/minecraft-1.21.11-0.18.4/client-intermediary.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/command_history.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/config/fabric/indigo-renderer.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/crash-reports/crash-2026-03-19_01.46.16-client.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/data/fabric_default_resource_packs.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/downloads/log.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-19-1.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-19-2.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-19-3.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-19-4.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-19-5.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-19-6.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-20-1.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-20-2.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-20-3.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-23-1.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-23-2.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-23-3.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-23-4.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-23-5.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-23-6.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-24-1.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-24-2.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-24-3.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-24-4.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-24-5.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/2026-03-24-6.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/debug-1.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/debug-2.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/debug-3.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/debug-4.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/debug-5.log.gz" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/debug.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/logs/latest.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/options.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/DIM-1/data/chunks.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/DIM-1/data/raids.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/DIM-1/data/world_border.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/DIM1/data/chunks.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/DIM1/data/raids_end.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/DIM1/data/world_border.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/00bb7f76-47ca-3891-96fe-03177d2fac78.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/0704e0ba-eaf6-3b26-b880-53fd45ec3b48.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/0b528170-9a17-3210-8f89-29a23a002245.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/0cad2f47-2665-3067-89f3-6434c639de1f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/0de21b13-73b3-37ba-84f2-92c78b6712c2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/11cdf046-d362-394c-93e8-583f0c5ef255.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/1344ba46-6b08-3a2e-813a-3106d9215e61.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/15e32ee2-096b-3f4e-a175-32675a0e4e9c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/19f51a77-b6fb-3469-a8b6-228ec5ce5961.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/1aca2fd8-a080-3d28-afe0-430fc033484e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/1c3a2857-e7ef-32a0-829f-3ff0829e8487.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/1e0b9d62-e071-33ba-b82e-1c564a46e2f0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/216c785c-0df1-3594-b574-a2156a14723d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/21a01de8-0b44-3383-b9a2-01a459723de1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/2210beb6-4dc2-38a8-8f45-f0cb49bb6846.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/22a7963d-2cf7-35ad-a382-cea698c4a382.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/25d814e7-4101-3c44-9bf7-65f7d6c6dd55.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/28507737-102c-35fd-ac17-02009db33c0a.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/2fadf78c-df6e-3f69-9afe-653fe25a83d0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/34077235-b312-3a6b-9fdd-0d5e06f91c0e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/37fb5f1a-f986-3b16-8135-e7bdb177538f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/3959aa12-3a9d-3fc4-84ad-d0d3c7c6550b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/3b73482c-4090-3c74-a2d4-17e9934c9bd9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/3c098a03-04cc-31fd-856f-be4ccab4daf7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/3e1fbeae-13f8-3fbb-9842-63bc739da918.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/3eec9f18-1d0e-3f17-917c-6994e7d034d1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/408d12c9-559c-3212-bca5-d1a3fc38a0f7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/41dc22e0-3e7d-3bce-88c0-a274eb3e3859.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/479b5936-9fd6-3f34-a6bd-40db6d59d9f4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/4878bcfc-e338-372f-9bb9-254339edb686.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/503b4b59-0d6c-31d1-9440-529de2c14614.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/575973e5-e497-3cb3-bb63-d114ffcff0b1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/5c5c7719-d2ce-30c8-bc42-ad9690493df6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/6004b361-ef29-34d2-b89c-32df237908c7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/618cb0ab-8f59-3811-afad-31574b3b487c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/6554aa36-758b-3cee-a8f7-555b71fa0c55.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/6b45a986-a4aa-3b68-85a3-c5041d0b6192.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/71f66ac1-c861-3de2-8cda-9d0f80277f27.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/75998694-2bae-3280-972d-d76ffee01fa1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/78b89d61-eeb6-339b-a649-bd65ff29a266.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/79588fdd-6216-324d-ac44-68b387fcfb5c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/7c45a0ca-f821-3da7-8901-484be45197c6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/7dc80f62-93ab-31a4-97b1-46f4b80402c9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/7e94e5c9-1ae4-352e-9cf6-8305e5b127c7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/83a9d3a3-9e1e-31ca-9e08-18626d61aedc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/8610364c-1fe9-3801-96a1-4fb3dc123fc9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/86e39a76-f063-3bee-9e1a-270f7c5ebf9f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/8900053b-f4fc-363a-959f-93166c198461.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/96cdc883-6e59-3e9c-a1a5-be60c3626ea3.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/97ca14d5-9f19-3536-8732-0f9262f3eb17.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/989691b1-d197-3995-a55e-281cda3663ae.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/a205b8da-efc6-37ad-8e1d-84c0239cdd21.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/a2d3cb04-2e77-32ea-a568-7872ba7e9c5c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/a4081500-9e8c-36ae-a97c-f165f9882cba.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/a6b4dba8-2dc6-368b-b6ba-80409a4c8f62.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/a6bafa0f-1b11-3eaa-b8e6-7e67117a081e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/aa672712-7b9a-35e7-9d78-80bd1544826b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/ae93e61c-5484-3859-844d-955ead0489d9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/aefde92f-3149-3d2f-9be8-de193376d23c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/af1e0784-3719-3271-9d4b-734c7d03d2c7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/b136c8aa-0654-3583-8db1-8749e12181a1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/b407f19b-cb0e-3acd-945a-df58aa7d7c7d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/b436a3b6-3bfd-34ab-a0ca-b7a09efebbdc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/b6529468-5313-3ea4-bc60-3e6ea6cabccd.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/bd0d6de2-7897-388f-8c0f-71e10002b81c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/c6d05243-c020-3d93-ad43-aa68ef2f4bcb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/c98b4c6a-9420-3bf0-87b7-0742781c94c8.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/ca94d3c2-08bb-3cb6-9c61-61015e7666c6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/cc8f980e-8ea7-381a-8715-01149d418cfb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/dcba42c1-27a4-3c10-af01-648a8cbd49eb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/de192d37-7eec-3daf-a76d-c22c1a8036fd.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/dec201cc-1fa4-3af7-9261-26208e4b16bf.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/dfdc5dbd-4a0e-3b6a-a815-601a03741434.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/e456eb14-598b-334f-9a18-0f7f93a2858c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/e8823481-a39c-3659-a564-a28f5ed6f193.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/e8e93d28-80c3-338d-b964-977ebd1f012f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/ed5fc327-7b3a-37aa-a9cf-7e33fcf19740.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/f2c5b984-5c4a-355c-800e-d2ce35cf8f1c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/f32cf69c-7cce-3f6d-81d4-191672800bce.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/f56bf8d6-603c-3250-9b1f-ef8f865996e1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/f61ca7c9-c051-37fb-bee7-11203541854b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/f835675c-e0ba-394b-82c9-8aaebeea0b9f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/f948ac75-0055-3be3-bc2b-d97345a02022.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/fb4c6c18-26a1-3d95-a13f-9a47871171a2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/advancements/fd6f2cd7-e2c4-325a-9688-114cce28bfc9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/data/chunks.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/data/raids.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/data/random_sequences.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/data/scoreboard.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/data/stopwatches.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/data/world_border.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/entities/r.-1.-1.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/entities/r.-1.0.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/entities/r.0.-1.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/entities/r.0.0.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/entities/r.1.-1.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/entities/r.1.0.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/level.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/level.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/00bb7f76-47ca-3891-96fe-03177d2fac78.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/00bb7f76-47ca-3891-96fe-03177d2fac78.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/0704e0ba-eaf6-3b26-b880-53fd45ec3b48.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/0704e0ba-eaf6-3b26-b880-53fd45ec3b48.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/0b528170-9a17-3210-8f89-29a23a002245.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/0b528170-9a17-3210-8f89-29a23a002245.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/0cad2f47-2665-3067-89f3-6434c639de1f.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/0cad2f47-2665-3067-89f3-6434c639de1f.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/0de21b13-73b3-37ba-84f2-92c78b6712c2.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/0de21b13-73b3-37ba-84f2-92c78b6712c2.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/11cdf046-d362-394c-93e8-583f0c5ef255.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/1344ba46-6b08-3a2e-813a-3106d9215e61.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/15e32ee2-096b-3f4e-a175-32675a0e4e9c.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/15e32ee2-096b-3f4e-a175-32675a0e4e9c.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/19f51a77-b6fb-3469-a8b6-228ec5ce5961.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/19f51a77-b6fb-3469-a8b6-228ec5ce5961.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/1aca2fd8-a080-3d28-afe0-430fc033484e.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/1aca2fd8-a080-3d28-afe0-430fc033484e.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/1c3a2857-e7ef-32a0-829f-3ff0829e8487.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/1c3a2857-e7ef-32a0-829f-3ff0829e8487.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/1e0b9d62-e071-33ba-b82e-1c564a46e2f0.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/1e0b9d62-e071-33ba-b82e-1c564a46e2f0.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/216c785c-0df1-3594-b574-a2156a14723d.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/21a01de8-0b44-3383-b9a2-01a459723de1.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/2210beb6-4dc2-38a8-8f45-f0cb49bb6846.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/2210beb6-4dc2-38a8-8f45-f0cb49bb6846.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/22a7963d-2cf7-35ad-a382-cea698c4a382.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/25d814e7-4101-3c44-9bf7-65f7d6c6dd55.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/25d814e7-4101-3c44-9bf7-65f7d6c6dd55.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/28507737-102c-35fd-ac17-02009db33c0a.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/28507737-102c-35fd-ac17-02009db33c0a.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/2fadf78c-df6e-3f69-9afe-653fe25a83d0.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/2fadf78c-df6e-3f69-9afe-653fe25a83d0.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/34077235-b312-3a6b-9fdd-0d5e06f91c0e.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/37fb5f1a-f986-3b16-8135-e7bdb177538f.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/37fb5f1a-f986-3b16-8135-e7bdb177538f.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/3959aa12-3a9d-3fc4-84ad-d0d3c7c6550b.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/3959aa12-3a9d-3fc4-84ad-d0d3c7c6550b.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/3b73482c-4090-3c74-a2d4-17e9934c9bd9.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/3c098a03-04cc-31fd-856f-be4ccab4daf7.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/3e1fbeae-13f8-3fbb-9842-63bc739da918.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/3eec9f18-1d0e-3f17-917c-6994e7d034d1.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/408d12c9-559c-3212-bca5-d1a3fc38a0f7.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/41dc22e0-3e7d-3bce-88c0-a274eb3e3859.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/41dc22e0-3e7d-3bce-88c0-a274eb3e3859.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/479b5936-9fd6-3f34-a6bd-40db6d59d9f4.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/479b5936-9fd6-3f34-a6bd-40db6d59d9f4.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/4878bcfc-e338-372f-9bb9-254339edb686.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/4878bcfc-e338-372f-9bb9-254339edb686.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/503b4b59-0d6c-31d1-9440-529de2c14614.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/575973e5-e497-3cb3-bb63-d114ffcff0b1.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/575973e5-e497-3cb3-bb63-d114ffcff0b1.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/5c5c7719-d2ce-30c8-bc42-ad9690493df6.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/5c5c7719-d2ce-30c8-bc42-ad9690493df6.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/6004b361-ef29-34d2-b89c-32df237908c7.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/6004b361-ef29-34d2-b89c-32df237908c7.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/618cb0ab-8f59-3811-afad-31574b3b487c.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/618cb0ab-8f59-3811-afad-31574b3b487c.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/6554aa36-758b-3cee-a8f7-555b71fa0c55.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/6554aa36-758b-3cee-a8f7-555b71fa0c55.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/6b45a986-a4aa-3b68-85a3-c5041d0b6192.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/6b45a986-a4aa-3b68-85a3-c5041d0b6192.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/71f66ac1-c861-3de2-8cda-9d0f80277f27.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/75998694-2bae-3280-972d-d76ffee01fa1.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/75998694-2bae-3280-972d-d76ffee01fa1.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/78b89d61-eeb6-339b-a649-bd65ff29a266.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/78b89d61-eeb6-339b-a649-bd65ff29a266.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/79588fdd-6216-324d-ac44-68b387fcfb5c.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/7c45a0ca-f821-3da7-8901-484be45197c6.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/7c45a0ca-f821-3da7-8901-484be45197c6.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/7dc80f62-93ab-31a4-97b1-46f4b80402c9.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/7e94e5c9-1ae4-352e-9cf6-8305e5b127c7.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/83a9d3a3-9e1e-31ca-9e08-18626d61aedc.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/83a9d3a3-9e1e-31ca-9e08-18626d61aedc.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/8610364c-1fe9-3801-96a1-4fb3dc123fc9.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/8610364c-1fe9-3801-96a1-4fb3dc123fc9.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/86e39a76-f063-3bee-9e1a-270f7c5ebf9f.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/86e39a76-f063-3bee-9e1a-270f7c5ebf9f.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/8900053b-f4fc-363a-959f-93166c198461.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/96cdc883-6e59-3e9c-a1a5-be60c3626ea3.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/96cdc883-6e59-3e9c-a1a5-be60c3626ea3.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/97ca14d5-9f19-3536-8732-0f9262f3eb17.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/989691b1-d197-3995-a55e-281cda3663ae.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/989691b1-d197-3995-a55e-281cda3663ae.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/a205b8da-efc6-37ad-8e1d-84c0239cdd21.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/a2d3cb04-2e77-32ea-a568-7872ba7e9c5c.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/a2d3cb04-2e77-32ea-a568-7872ba7e9c5c.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/a4081500-9e8c-36ae-a97c-f165f9882cba.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/a4081500-9e8c-36ae-a97c-f165f9882cba.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/a6b4dba8-2dc6-368b-b6ba-80409a4c8f62.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/a6b4dba8-2dc6-368b-b6ba-80409a4c8f62.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/a6bafa0f-1b11-3eaa-b8e6-7e67117a081e.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/a6bafa0f-1b11-3eaa-b8e6-7e67117a081e.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/aa672712-7b9a-35e7-9d78-80bd1544826b.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/ae93e61c-5484-3859-844d-955ead0489d9.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/ae93e61c-5484-3859-844d-955ead0489d9.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/aefde92f-3149-3d2f-9be8-de193376d23c.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/aefde92f-3149-3d2f-9be8-de193376d23c.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/af1e0784-3719-3271-9d4b-734c7d03d2c7.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/b136c8aa-0654-3583-8db1-8749e12181a1.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/b407f19b-cb0e-3acd-945a-df58aa7d7c7d.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/b436a3b6-3bfd-34ab-a0ca-b7a09efebbdc.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/b6529468-5313-3ea4-bc60-3e6ea6cabccd.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/b6529468-5313-3ea4-bc60-3e6ea6cabccd.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/bd0d6de2-7897-388f-8c0f-71e10002b81c.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/bd0d6de2-7897-388f-8c0f-71e10002b81c.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/c6d05243-c020-3d93-ad43-aa68ef2f4bcb.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/c6d05243-c020-3d93-ad43-aa68ef2f4bcb.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/c98b4c6a-9420-3bf0-87b7-0742781c94c8.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/c98b4c6a-9420-3bf0-87b7-0742781c94c8.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/ca94d3c2-08bb-3cb6-9c61-61015e7666c6.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/ca94d3c2-08bb-3cb6-9c61-61015e7666c6.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/cc8f980e-8ea7-381a-8715-01149d418cfb.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/cc8f980e-8ea7-381a-8715-01149d418cfb.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/dcba42c1-27a4-3c10-af01-648a8cbd49eb.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/dcba42c1-27a4-3c10-af01-648a8cbd49eb.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/de192d37-7eec-3daf-a76d-c22c1a8036fd.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/dec201cc-1fa4-3af7-9261-26208e4b16bf.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/dec201cc-1fa4-3af7-9261-26208e4b16bf.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/dfdc5dbd-4a0e-3b6a-a815-601a03741434.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/e456eb14-598b-334f-9a18-0f7f93a2858c.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/e456eb14-598b-334f-9a18-0f7f93a2858c.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/e8823481-a39c-3659-a564-a28f5ed6f193.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/e8e93d28-80c3-338d-b964-977ebd1f012f.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/e8e93d28-80c3-338d-b964-977ebd1f012f.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/ed5fc327-7b3a-37aa-a9cf-7e33fcf19740.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f2c5b984-5c4a-355c-800e-d2ce35cf8f1c.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f2c5b984-5c4a-355c-800e-d2ce35cf8f1c.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f32cf69c-7cce-3f6d-81d4-191672800bce.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f32cf69c-7cce-3f6d-81d4-191672800bce.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f56bf8d6-603c-3250-9b1f-ef8f865996e1.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f56bf8d6-603c-3250-9b1f-ef8f865996e1.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f61ca7c9-c051-37fb-bee7-11203541854b.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f61ca7c9-c051-37fb-bee7-11203541854b.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f835675c-e0ba-394b-82c9-8aaebeea0b9f.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f835675c-e0ba-394b-82c9-8aaebeea0b9f.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f948ac75-0055-3be3-bc2b-d97345a02022.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/f948ac75-0055-3be3-bc2b-d97345a02022.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/fb4c6c18-26a1-3d95-a13f-9a47871171a2.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/fb4c6c18-26a1-3d95-a13f-9a47871171a2.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/fd6f2cd7-e2c4-325a-9688-114cce28bfc9.dat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/fd6f2cd7-e2c4-325a-9688-114cce28bfc9.dat_old" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/poi/r.-1.-1.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/poi/r.-1.-2.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/poi/r.-1.0.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/poi/r.0.-1.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/poi/r.0.-2.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/poi/r.0.0.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/poi/r.1.-1.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/poi/r.1.-2.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/poi/r.1.0.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/region/r.-1.-1.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/region/r.-1.-2.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/region/r.-1.0.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/region/r.0.-1.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/region/r.0.-2.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/region/r.0.0.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/region/r.1.-1.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/region/r.1.-2.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/region/r.1.0.mca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/session.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/00bb7f76-47ca-3891-96fe-03177d2fac78.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/0704e0ba-eaf6-3b26-b880-53fd45ec3b48.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/0b528170-9a17-3210-8f89-29a23a002245.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/0cad2f47-2665-3067-89f3-6434c639de1f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/0de21b13-73b3-37ba-84f2-92c78b6712c2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/11cdf046-d362-394c-93e8-583f0c5ef255.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/1344ba46-6b08-3a2e-813a-3106d9215e61.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/15e32ee2-096b-3f4e-a175-32675a0e4e9c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/19f51a77-b6fb-3469-a8b6-228ec5ce5961.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/1aca2fd8-a080-3d28-afe0-430fc033484e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/1c3a2857-e7ef-32a0-829f-3ff0829e8487.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/1e0b9d62-e071-33ba-b82e-1c564a46e2f0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/216c785c-0df1-3594-b574-a2156a14723d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/21a01de8-0b44-3383-b9a2-01a459723de1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/2210beb6-4dc2-38a8-8f45-f0cb49bb6846.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/22a7963d-2cf7-35ad-a382-cea698c4a382.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/25d814e7-4101-3c44-9bf7-65f7d6c6dd55.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/28507737-102c-35fd-ac17-02009db33c0a.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/2fadf78c-df6e-3f69-9afe-653fe25a83d0.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/34077235-b312-3a6b-9fdd-0d5e06f91c0e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/37fb5f1a-f986-3b16-8135-e7bdb177538f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/3959aa12-3a9d-3fc4-84ad-d0d3c7c6550b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/3b73482c-4090-3c74-a2d4-17e9934c9bd9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/3c098a03-04cc-31fd-856f-be4ccab4daf7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/3e1fbeae-13f8-3fbb-9842-63bc739da918.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/3eec9f18-1d0e-3f17-917c-6994e7d034d1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/408d12c9-559c-3212-bca5-d1a3fc38a0f7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/41dc22e0-3e7d-3bce-88c0-a274eb3e3859.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/479b5936-9fd6-3f34-a6bd-40db6d59d9f4.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/4878bcfc-e338-372f-9bb9-254339edb686.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/503b4b59-0d6c-31d1-9440-529de2c14614.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/575973e5-e497-3cb3-bb63-d114ffcff0b1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/5c5c7719-d2ce-30c8-bc42-ad9690493df6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/6004b361-ef29-34d2-b89c-32df237908c7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/618cb0ab-8f59-3811-afad-31574b3b487c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/6554aa36-758b-3cee-a8f7-555b71fa0c55.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/6b45a986-a4aa-3b68-85a3-c5041d0b6192.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/71f66ac1-c861-3de2-8cda-9d0f80277f27.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/75998694-2bae-3280-972d-d76ffee01fa1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/78b89d61-eeb6-339b-a649-bd65ff29a266.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/79588fdd-6216-324d-ac44-68b387fcfb5c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/7c45a0ca-f821-3da7-8901-484be45197c6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/7dc80f62-93ab-31a4-97b1-46f4b80402c9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/7e94e5c9-1ae4-352e-9cf6-8305e5b127c7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/83a9d3a3-9e1e-31ca-9e08-18626d61aedc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/8610364c-1fe9-3801-96a1-4fb3dc123fc9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/86e39a76-f063-3bee-9e1a-270f7c5ebf9f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/8900053b-f4fc-363a-959f-93166c198461.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/96cdc883-6e59-3e9c-a1a5-be60c3626ea3.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/97ca14d5-9f19-3536-8732-0f9262f3eb17.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/989691b1-d197-3995-a55e-281cda3663ae.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/a205b8da-efc6-37ad-8e1d-84c0239cdd21.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/a2d3cb04-2e77-32ea-a568-7872ba7e9c5c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/a4081500-9e8c-36ae-a97c-f165f9882cba.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/a6b4dba8-2dc6-368b-b6ba-80409a4c8f62.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/a6bafa0f-1b11-3eaa-b8e6-7e67117a081e.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/aa672712-7b9a-35e7-9d78-80bd1544826b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/ab8db6cf-78bd-396a-b9c3-4e2021f3ea40.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/ae93e61c-5484-3859-844d-955ead0489d9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/aefde92f-3149-3d2f-9be8-de193376d23c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/af1e0784-3719-3271-9d4b-734c7d03d2c7.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/b136c8aa-0654-3583-8db1-8749e12181a1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/b407f19b-cb0e-3acd-945a-df58aa7d7c7d.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/b436a3b6-3bfd-34ab-a0ca-b7a09efebbdc.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/b6529468-5313-3ea4-bc60-3e6ea6cabccd.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/bd0d6de2-7897-388f-8c0f-71e10002b81c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/c6d05243-c020-3d93-ad43-aa68ef2f4bcb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/c98b4c6a-9420-3bf0-87b7-0742781c94c8.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/ca94d3c2-08bb-3cb6-9c61-61015e7666c6.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/cc8f980e-8ea7-381a-8715-01149d418cfb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/dcba42c1-27a4-3c10-af01-648a8cbd49eb.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/de192d37-7eec-3daf-a76d-c22c1a8036fd.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/dec201cc-1fa4-3af7-9261-26208e4b16bf.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/dfdc5dbd-4a0e-3b6a-a815-601a03741434.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/e456eb14-598b-334f-9a18-0f7f93a2858c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/e8823481-a39c-3659-a564-a28f5ed6f193.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/e8e93d28-80c3-338d-b964-977ebd1f012f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/ed5fc327-7b3a-37aa-a9cf-7e33fcf19740.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/f2c5b984-5c4a-355c-800e-d2ce35cf8f1c.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/f32cf69c-7cce-3f6d-81d4-191672800bce.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/f56bf8d6-603c-3250-9b1f-ef8f865996e1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/f61ca7c9-c051-37fb-bee7-11203541854b.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/f835675c-e0ba-394b-82c9-8aaebeea0b9f.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/f948ac75-0055-3be3-bc2b-d97345a02022.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/fb4c6c18-26a1-3d95-a13f-9a47871171a2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/saves/New World/stats/fd6f2cd7-e2c4-325a-9688-114cce28bfc9.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/run/usercache.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/.cache/31b55dd6e34996cbd7baa016e5c749650bfd1cd0" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/.cache/324c5dd31b5a245fc63971c82cffd14a663e21cc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/.cache/5604b37d8558c4c3fbf588d1164680b4a42d972e" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/.cache/6cbd332be0eb1ff71d53d2a8357afacfc0e1c11f" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/.cache/fb594731a81769a5219efdc14b2f9999fb8bb033" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/deepslate_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/magic_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_button.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_door.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_fence.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_fence_gate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_lamp.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_pressure_plate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_slab.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_stairs.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_trapdoor.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/pink_garnet_wall.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/blockstates/raw_pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/cauliflower.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/chisel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/deepslate_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/magic_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_axe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_button.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_door.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_fence.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_fence_gate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_hammer.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_hoe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_lamp.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_pickaxe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_pressure_plate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_shovel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_slab.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_stairs.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_sword.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_trapdoor.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pink_garnet_wall.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/pocket_dimension_key.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/raw_pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/raw_pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/items/starlight_ashes.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/deepslate_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/magic_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_button.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_button_inventory.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_button_pressed.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_door_bottom_left.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_door_bottom_left_open.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_door_bottom_right.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_door_bottom_right_open.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_door_top_left.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_door_top_left_open.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_door_top_right.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_door_top_right_open.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_fence_gate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_fence_gate_open.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_fence_gate_wall.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_fence_gate_wall_open.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_fence_inventory.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_fence_post.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_fence_side.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_lamp.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_lamp_on.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_pressure_plate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_pressure_plate_down.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_slab.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_slab_top.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_stairs.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_stairs_inner.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_stairs_outer.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_trapdoor_bottom.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_trapdoor_open.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_trapdoor_top.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_wall_inventory.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_wall_post.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_wall_side.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/pink_garnet_wall_side_tall.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/block/raw_pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/cauliflower.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/chisel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/pink_garnet_axe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/pink_garnet_door.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/pink_garnet_hammer.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/pink_garnet_hoe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/pink_garnet_pickaxe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/pink_garnet_shovel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/pink_garnet_sword.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/pocket_dimension_key.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/raw_pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/assets/workmod/models/item/starlight_ashes.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/doors.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/fence_gates.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/fences.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/mineable/pickaxe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/needs_diamond_tool.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/trapdoors.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/minecraft/tags/block/walls.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/building_blocks/magic_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/building_blocks/pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/building_blocks/pink_garnet_slab.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/building_blocks/pink_garnet_stairs.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/building_blocks/raw_pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/decorations/pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/decorations/pink_garnet_fence.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/decorations/raw_pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/misc/pink_garnet_from_blasting_deepslate_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/misc/pink_garnet_from_blasting_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/misc/pink_garnet_from_blasting_raw_pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/misc/pink_garnet_from_smelting_deepslate_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/misc/pink_garnet_from_smelting_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/misc/pink_garnet_from_smelting_raw_pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/misc/starlight_ashes.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/redstone/pink_garnet_button.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/redstone/pink_garnet_door.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/redstone/pink_garnet_fence_gate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/redstone/pink_garnet_pressure_plate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/redstone/pink_garnet_trapdoor.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/advancement/recipes/tools/chisel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/deepslate_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_button.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_door.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_fence.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_fence_gate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_pressure_plate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_slab.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_stairs.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_trapdoor.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/pink_garnet_wall.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/loot_table/blocks/raw_pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/chisel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/magic_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_button.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_door.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_fence.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_fence_gate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_from_blasting_deepslate_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_from_blasting_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_from_blasting_raw_pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_from_smelting_deepslate_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_from_smelting_pink_garnet_ore.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_from_smelting_raw_pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_pressure_plate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_slab.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_stairs.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/pink_garnet_trapdoor.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/raw_pink_garnet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/raw_pink_garnet_block.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/recipe/starlight_ashes.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/tags/block/incorrect_for_pink_garnet_tool.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/tags/block/needs_pink_garnet_tool.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/tags/item/pink_garnet_tool_materials.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/generated/data/workmod/tags/item/transformable_items.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/Workmod.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/WorkmodDataGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/block/ModBlocks.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/block/custom/MagicBlock.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/block/custom/PinkGarnetLampBlock.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/client/WorkmodClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/component/ModDataComponentTypes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/datagen/ModBlockTagProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/datagen/ModItemTagProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/datagen/ModLootTableProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/datagen/ModModelProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/datagen/ModRecipeGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/datagen/ModRecipeProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/item/ModFuel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/item/ModItemGroups.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/item/ModItems.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/item/ModToolMaterial.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/item/ToolTip.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/item/custom/ChiselItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/item/custom/HammerItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/item/custom/ModConsumableComponents.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/item/custom/ModFoodComponent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/util/HammerUsageEvent.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/net/yelraf/workmod/util/ModTags.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/items/dimensional_blade.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/lang/en_us.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/models/item/dimensional_blade_handheld.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/models/item/dimensional_blade_item.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/deepslate_pink_garnet_ore.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/magic_block.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/pink_garnet_block.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/pink_garnet_door_bottom.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/pink_garnet_door_top.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/pink_garnet_lamp.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/pink_garnet_lamp_on.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/pink_garnet_ore.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/pink_garnet_trapdoor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/block/raw_pink_garnet_block.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/cauliflower.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/chisel.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/dimensional_blade_handheld.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/dimensional_blade_item.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pink_garnet.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pink_garnet_axe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pink_garnet_door.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pink_garnet_hammer.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pink_garnet_hoe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pink_garnet_pickaxe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pink_garnet_shovel.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pink_garnet_sword.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pink_garnet_sword1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/pocket_dimension_key.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/raw_pink_garnet.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/workmod/textures/item/starlight_ashes.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/fabric.mod.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/workmod.mixins.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Workmod" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Workmod" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Workmod" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="documentation" type="c8890929:TasksNode$1" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SirYelraf&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/SirYelraf/Workmod.git&quot;,
+    &quot;accountId&quot;: &quot;f4833f75-80a0-4d32-b88a-8cb80d4239d3&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3B9MSaYuBh1TP11u5wxrN3GfDgY" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Minecraft Client.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build Workmod.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.C:/Users/farle/Downloads/workmod2 [wrapper].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Download Sources.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Run Client.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Workmod [:net.fabricmc.devlaunchinjector.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Workmod [build].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Workmod [genEclipseRuns].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Workmod [javadoc].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Workmod [runClient].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Workmod [runDatagen].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/farle/Downloads/Workmod/src/main/resources/assets/workmod/textures/item&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\farle\Downloads\Workmod\src\main\resources\assets\workmod\textures\item" />
+      <recent name="C:\Users\farle\Downloads\workmod2" />
+      <recent name="C:\Users\farle\Downloads\workmod2\src" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\farle\Downloads\Workmod\src\main\resources\data\workmod\dimension" />
+      <recent name="C:\Users\farle\Downloads\Workmod\src\main\resources\assets\workmod\textures\item" />
+      <recent name="C:\Users\farle\Downloads\Workmod\src\main\resources\assets\workmod\textures\block" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Minecraft Client">
+    <configuration name="Run Client" type="GradleRunConfiguration" factoryName="Gradle">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="runClient" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Workmod [build]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="build" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Workmod [genEclipseRuns]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="genEclipseRuns" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Workmod [javadoc]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="javadoc" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Workmod [runClient]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="runClient" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Workmod [runDatagen]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="runDatagen" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Gradle.Run Client" />
+      <item itemvalue="Gradle.Workmod [build]" />
+      <item itemvalue="Gradle.Workmod [genEclipseRuns]" />
+      <item itemvalue="Gradle.Workmod [javadoc]" />
+      <item itemvalue="Gradle.Workmod [runClient]" />
+      <item itemvalue="Gradle.Workmod [runDatagen]" />
+      <item itemvalue="Application.Data Generation" />
+      <item itemvalue="Application.Minecraft Client" />
+      <item itemvalue="Application.Minecraft Server" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.Workmod [javadoc]" />
+        <item itemvalue="Gradle.Workmod [genEclipseRuns]" />
+        <item itemvalue="Gradle.Workmod [runClient]" />
+        <item itemvalue="Gradle.Workmod [build]" />
+        <item itemvalue="Gradle.Workmod [runDatagen]" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5645824b-d8a2-4c85-94f5-a0be4d1fd047" name="Changes" comment="" />
+      <created>1773896835550</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773896835550</updated>
+    </task>
+    <servers />
+  </component>
+</project>

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "P": "workmod:pink_garnet",
+    "R": "workmod:raw_pink_garnet_block"
+  },
+  "pattern": [
+    "RRR",
+    "RPR",
+    "RRR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "workmod:magic_block"
+  }
+}

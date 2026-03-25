@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "workmod:pink_garnet_sword": 4
+    },
+    "minecraft:picked_up": {
+      "minecraft:porkchop": 3,
+      "minecraft:mutton": 2
+    },
+    "minecraft:killed": {
+      "minecraft:sheep": 1,
+      "minecraft:pig": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 759,
+      "minecraft:time_since_rest": 352,
+      "minecraft:walk_one_cm": 745,
+      "minecraft:total_world_time": 384,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 72,
+      "minecraft:mob_kills": 3,
+      "minecraft:play_time": 352,
+      "minecraft:damage_dealt": 225,
+      "minecraft:jump": 9,
+      "minecraft:time_since_death": 352
+    }
+  },
+  "DataVersion": 4671
+}

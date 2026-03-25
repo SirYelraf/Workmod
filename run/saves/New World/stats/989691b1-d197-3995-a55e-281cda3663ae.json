@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "workmod:pink_garnet_fence_gate": 2,
+      "workmod:pink_garnet_pressure_plate": 1,
+      "minecraft:iron_golem_spawn_egg": 1,
+      "workmod:dimensional_blade": 7,
+      "workmod:cauliflower": 1,
+      "workmod:pink_garnet_stairs": 1,
+      "workmod:pink_garnet_slab": 4,
+      "workmod:pink_garnet_fence": 4,
+      "workmod:pink_garnet_wall": 10,
+      "workmod:pink_garnet_trapdoor": 2,
+      "workmod:pink_garnet_button": 1
+    },
+    "minecraft:mined": {
+      "minecraft:structure_void": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 19,
+      "minecraft:time_since_rest": 3640,
+      "minecraft:walk_one_cm": 4061,
+      "minecraft:total_world_time": 4534,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 2,
+      "minecraft:damage_taken": 30,
+      "minecraft:damage_dealt": 1200,
+      "minecraft:play_time": 3640,
+      "minecraft:jump": 10,
+      "minecraft:time_since_death": 3640
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 1,
+      "minecraft:iron_golem": 1
+    }
+  },
+  "DataVersion": 4671
+}

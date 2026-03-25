@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "workmod:pink_garnet_hammer": 3
+    },
+    "minecraft:mined": {
+      "minecraft:grass_block": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 61,
+      "minecraft:time_since_rest": 336,
+      "minecraft:walk_one_cm": 861,
+      "minecraft:total_world_time": 370,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 36,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 180,
+      "minecraft:play_time": 336,
+      "minecraft:damage_dealt": 200,
+      "minecraft:jump": 4,
+      "minecraft:time_since_death": 336
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 1
+    }
+  },
+  "DataVersion": 4671
+}

@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 2066,
+      "minecraft:walk_one_cm": 1837,
+      "minecraft:leave_game": 1,
+      "minecraft:walk_under_water_one_cm": 1293,
+      "minecraft:play_time": 2066,
+      "minecraft:jump": 3,
+      "minecraft:time_since_death": 2066,
+      "minecraft:sprint_one_cm": 70,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:total_world_time": 2132,
+      "minecraft:fly_one_cm": 34019,
+      "minecraft:walk_on_water_one_cm": 14,
+      "minecraft:sneak_time": 72
+    },
+    "minecraft:used": {
+      "minecraft:stone": 8,
+      "workmod:chisel": 11
+    }
+  },
+  "DataVersion": 4671
+}

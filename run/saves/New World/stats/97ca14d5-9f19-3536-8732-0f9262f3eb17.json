@@ -1,0 +1,18 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 532,
+      "minecraft:walk_one_cm": 1134,
+      "minecraft:total_world_time": 532,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 532,
+      "minecraft:time_since_death": 532
+    },
+    "minecraft:used": {
+      "minecraft:birch_door": 1,
+      "workmod:pink_garnet_trapdoor": 2,
+      "workmod:pink_garnet_door": 4
+    }
+  },
+  "DataVersion": 4671
+}

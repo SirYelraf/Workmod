@@ -1,0 +1,18 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 641,
+      "minecraft:walk_one_cm": 76,
+      "minecraft:total_world_time": 641,
+      "minecraft:leave_game": 2,
+      "minecraft:play_time": 641,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 641
+    },
+    "minecraft:used": {
+      "minecraft:stone": 1,
+      "workmod:chisel": 1
+    }
+  },
+  "DataVersion": 4671
+}

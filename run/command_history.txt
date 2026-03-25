@@ -1,0 +1,35 @@
+/gamemode survival
+/gamemode creative
+/give Player840 workmod:pink_garnet_sword
+/gamemode survival
+/time set day
+/gamemode creative
+/gamemode survival
+/give Player847 workmod:pink_garnet_hammer
+/gamemode creative
+/gamemode survival
+/kill @e
+/gamemode creative
+/time set noon
+/summon minecraft:mannequin ~ ~ ~ {profile: "Notch",CustomName:'{"text":"Notch"}'}
+/gamemode survival
+/give Player372 workmod:cauliflower 64
+/gamemode creative
+/time set noon
+/give Player444 minecraft:structure_block
+/give Player444 minecraft:structure_void
+/gamemode survival
+/gamemode creative
+/time set day
+/summon minecraft:warden
+/summon minecraft:ender_dragon
+/teleport @a Player227
+/gamemode sur
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/gamemode creative
+/gamemode survival
+/effect clear
+/give Player211 workmod:cauliflower
+/give @s workmod:cauliflower

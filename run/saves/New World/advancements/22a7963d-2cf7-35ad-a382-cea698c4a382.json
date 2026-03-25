@@ -1,0 +1,153 @@
+{
+  "minecraft:recipes/decorations/ladder": {
+    "criteria": {
+      "has_stick": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/redstone/pink_garnet_fence_gate": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/redstone/pink_garnet_door": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/building_blocks/pink_garnet_stairs": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/tools/chisel": {
+    "criteria": {
+      "has_pink_garnet": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_axe": {
+    "criteria": {
+      "has_stick": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/building_blocks/magic_block": {
+    "criteria": {
+      "has_pink_garnet": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_spear": {
+    "criteria": {
+      "has_stick": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/building_blocks/raw_pink_garnet": {
+    "criteria": {
+      "has_raw_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/building_blocks/pink_garnet": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/decorations/pink_garnet_fence": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/misc/starlight_ashes": {
+    "criteria": {
+      "has_chisel": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/decorations/pink_garnet_block": {
+    "criteria": {
+      "has_pink_garnet": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/campfire": {
+    "criteria": {
+      "has_stick": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_hoe": {
+    "criteria": {
+      "has_stick": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/redstone/pink_garnet_button": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_pickaxe": {
+    "criteria": {
+      "has_stick": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/wooden_shovel": {
+    "criteria": {
+      "has_stick": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/redstone/pink_garnet_trapdoor": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/building_blocks/pink_garnet_slab": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/wooden_sword": {
+    "criteria": {
+      "has_stick": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/redstone/pink_garnet_pressure_plate": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-23 13:22:48 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:beach": "2026-03-23 13:22:49 -0500"
+    },
+    "done": false
+  },
+  "DataVersion": 4671
+}

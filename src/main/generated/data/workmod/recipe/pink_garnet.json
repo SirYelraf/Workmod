@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "workmod:pink_garnet_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "workmod:pink_garnet"
+  }
+}

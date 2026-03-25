@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "pink_garnet",
+  "ingredient": "workmod:raw_pink_garnet",
+  "result": {
+    "id": "workmod:pink_garnet"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": "gui",
+        "model": {
+          "type": "minecraft:model",
+          "model": "workmod:item/dimensional_blade_item"
+        }
+      },
+      {
+        "when": "fixed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "workmod:item/dimensional_blade_item"
+        }
+      },
+      {
+        "when": "head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "workmod:item/dimensional_blade_item"
+        }
+      },
+      {
+        "when": "ground",
+        "model": {
+          "type": "minecraft:model",
+          "model": "workmod:item/dimensional_blade_item"
+        }
+      },
+      {
+        "when": "firstperson_righthand",
+        "model": {
+          "type": "minecraft:model",
+          "model": "workmod:item/dimensional_blade_handheld"
+        }
+      },
+      {
+        "when": "firstperson_lefthand",
+        "model": {
+          "type": "minecraft:model",
+          "model": "workmod:item/dimensional_blade_handheld"
+        }
+      },
+      {
+        "when": "thirdperson_righthand",
+        "model": {
+          "type": "minecraft:model",
+          "model": "workmod:item/dimensional_blade_handheld"
+        }
+      },
+      {
+        "when": "thirdperson_lefthand",
+        "model": {
+          "type": "minecraft:model",
+          "model": "workmod:item/dimensional_blade_handheld"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "workmod:item/dimensional_blade_item"
+    }
+  }
+}

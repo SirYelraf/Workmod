@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 612,
+      "minecraft:walk_one_cm": 827,
+      "minecraft:total_world_time": 628,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 612,
+      "minecraft:time_since_death": 612
+    },
+    "minecraft:used": {
+      "workmod:pink_garnet_lamp": 1
+    }
+  },
+  "DataVersion": 4671
+}

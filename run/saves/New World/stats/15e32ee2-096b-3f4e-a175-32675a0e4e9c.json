@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "workmod:pink_garnet_door": 3
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 614,
+      "minecraft:walk_one_cm": 1017,
+      "minecraft:total_world_time": 1061,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 805,
+      "minecraft:crouch_one_cm": 82,
+      "minecraft:sneak_time": 26,
+      "minecraft:play_time": 614,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 614
+    }
+  },
+  "DataVersion": 4671
+}

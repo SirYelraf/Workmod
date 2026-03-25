@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:crafted": {
+      "workmod:pink_garnet_block": 1,
+      "workmod:pink_garnet": 9,
+      "workmod:raw_pink_garnet_block": 1
+    },
+    "minecraft:used": {
+      "minecraft:crafting_table": 1,
+      "workmod:chisel": 21
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 6,
+      "minecraft:time_since_rest": 3028,
+      "minecraft:walk_one_cm": 364,
+      "minecraft:total_world_time": 4896,
+      "minecraft:fly_one_cm": 49059,
+      "minecraft:crouch_one_cm": 24,
+      "minecraft:sneak_time": 174,
+      "minecraft:play_time": 3028,
+      "minecraft:jump": 4,
+      "minecraft:time_since_death": 3028
+    }
+  },
+  "DataVersion": 4671
+}

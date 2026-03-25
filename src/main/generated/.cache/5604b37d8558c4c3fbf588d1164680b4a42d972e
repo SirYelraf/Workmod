@@ -1,0 +1,10 @@
+// 1.21.11	-999999999-01-01T00:00:00	WorkMod/Tags for minecraft:block
+7b2605abbf248999a9a20fa27cb48c4dd6e68b34 data/minecraft/tags/block/doors.json
+9fdac0ff0d631e0964c57dc4736befd870f4bb14 data/minecraft/tags/block/fence_gates.json
+db1fdd7bb5f39bc7955d517ea3b8eb7da43e0bc5 data/minecraft/tags/block/fences.json
+78e8abf68df052ddd159c30652aad425ca65884c data/minecraft/tags/block/mineable/pickaxe.json
+78e8abf68df052ddd159c30652aad425ca65884c data/minecraft/tags/block/needs_diamond_tool.json
+5ee71e839e1c572010b68ab5d10efaf2de513e08 data/minecraft/tags/block/trapdoors.json
+b979e12aa2e26dd9ad2ce76d93e1f3db75fe97c1 data/minecraft/tags/block/walls.json
+8f98dab7cb8755a203e8df7b3524259abeb05ee7 data/workmod/tags/block/incorrect_for_pink_garnet_tool.json
+a5a43859c83045eadc7ce92e9a81e8fa546c861d data/workmod/tags/block/needs_pink_garnet_tool.json

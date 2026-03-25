@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "workmod:pink_garnet_block"
+  ],
+  "result": {
+    "count": 1,
+    "id": "workmod:pink_garnet_button"
+  }
+}

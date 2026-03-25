@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "workmod:chisel"
+  ],
+  "result": {
+    "count": 64,
+    "id": "workmod:starlight_ashes"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "item.workmod.pink_garnet": "Pink Garnet",
+  "item.workmod.raw_pink_garnet": "Raw Pink Garnet",
+
+  "block.workmod.pink_garnet_block": "Pink Garnet Block",
+  "block.workmod.raw_pink_garnet_block": "Raw Pink Garnet Block",
+
+  "block.workmod.pink_garnet_stairs": "Pink Garnet Stairs",
+  "block.workmod.pink_garnet_slab": "Pink Garnet Slab",
+  "block.workmod.pink_garnet_trapdoor": "Pink Garnet Trapdoor",
+  "block.workmod.pink_garnet_door": "Pink Garnet Door",
+  "block.workmod.pink_garnet_button": "Pink Garnet Button",
+  "block.workmod.pink_garnet_fence": "Pink Garnet Fence",
+  "block.workmod.pink_garnet_fence_gate": "Pink Garnet Fence Gate",
+  "block.workmod.pink_garnet_pressure_plate": "Pink Garnet Pressure Plate",
+  "block.workmod.pink_garnet_wall": "Pink Garnet Wall",
+
+  "block.workmod.pink_garnet_lamp": "Pink Garnet Lamp",
+  
+
+  "itemgroup.workmod.pink_garnet_items": "Pink Garnet Items",
+  "itemgroup.workmod.pink_garnet_blocks": "Pink Garnet Blocks",
+
+  "block.workmod.pink_garnet_ore": "Pink Garnet Ore",
+  "block.workmod.deepslate_pink_garnet_ore": "Deepslate Pink Garnet Ore",
+
+  "item.workmod.chisel": "Chisel",
+  "tooltip.workmod.chisel": "Sneak for more Info",
+  "tooltip.workmod.chisel.shift_down": "HEHEHEHE",
+  "item.workmod.cauliflower": "Cauliflower",
+  "item.workmod.starlight_ashes": "Starlight Ashes",
+
+  "block.workmod.magic_block": "Magic Block",
+
+  "item.workmod.pink_garnet_sword": "Pink Garnet Sword",
+  "item.workmod.pink_garnet_pickaxe": "Pink Garnet Pickaxe",
+  "item.workmod.pink_garnet_axe": "Pink Garnet Axe",
+  "item.workmod.pink_garnet_shovel": "Pink Garnet Shovel",
+  "item.workmod.pink_garnet_hoe": "Pink Garnet Hoe",
+
+  "item.workmod.pink_garnet_hammer": "Pink Garnet Hammer",
+
+  "item.workmod.dimensional_blade": "Dimensional Blade",
+  "item.workmod.pocket_dimension_key": "Pocket Dimension Key"
+}

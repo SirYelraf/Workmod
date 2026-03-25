@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:iron_golem": 1
+    },
+    "minecraft:used": {
+      "minecraft:iron_golem_spawn_egg": 1,
+      "workmod:dimensional_blade": 5
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 994,
+      "minecraft:time_since_rest": 956,
+      "minecraft:walk_one_cm": 850,
+      "minecraft:total_world_time": 956,
+      "minecraft:fly_one_cm": 5872,
+      "minecraft:mob_kills": 1,
+      "minecraft:sneak_time": 28,
+      "minecraft:play_time": 956,
+      "minecraft:damage_dealt": 1000,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 956
+    }
+  },
+  "DataVersion": 4671
+}

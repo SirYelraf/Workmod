@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:crafted": {
+      "workmod:pink_garnet_slab": 6,
+      "workmod:pink_garnet_door": 3,
+      "workmod:pink_garnet": 18,
+      "workmod:pink_garnet_trapdoor": 2,
+      "workmod:pink_garnet_fence_gate": 1,
+      "workmod:pink_garnet_fence": 3,
+      "workmod:pink_garnet_stairs": 4
+    },
+    "minecraft:used": {
+      "workmod:pink_garnet_fence_gate": 1,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 3,
+      "minecraft:time_since_rest": 1414,
+      "minecraft:total_world_time": 1424,
+      "minecraft:leave_game": 1,
+      "minecraft:play_time": 1414,
+      "minecraft:time_since_death": 1414
+    }
+  },
+  "DataVersion": 4671
+}

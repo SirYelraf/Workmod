@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "workmod:pink_garnet_hammer": 484
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 1003,
+      "minecraft:time_since_rest": 877,
+      "minecraft:walk_one_cm": 156,
+      "minecraft:total_world_time": 877,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 2222,
+      "minecraft:sneak_time": 39,
+      "minecraft:play_time": 877,
+      "minecraft:jump": 3,
+      "minecraft:time_since_death": 877
+    },
+    "minecraft:broken": {
+      "workmod:pink_garnet_hammer": 1
+    },
+    "minecraft:mined": {
+      "minecraft:granite": 23,
+      "minecraft:andesite": 2,
+      "minecraft:diorite": 63,
+      "minecraft:copper_ore": 14,
+      "minecraft:stone": 382
+    }
+  },
+  "DataVersion": 4671
+}

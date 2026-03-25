@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:needs_iron_tool",
+    "workmod:pink_garnet_block",
+    "workmod:raw_pink_garnet_block",
+    "workmod:pink_garnet_ore",
+    "workmod:deepslate_pink_garnet_ore"
+  ]
+}

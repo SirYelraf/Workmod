@@ -1,0 +1,57 @@
+{
+  "workmod:recipes/tools/chisel": {
+    "criteria": {
+      "has_pink_garnet": "2026-03-19 22:06:01 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/building_blocks/magic_block": {
+    "criteria": {
+      "has_pink_garnet": "2026-03-19 22:06:01 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-03-19 22:06:02 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/building_blocks/raw_pink_garnet": {
+    "criteria": {
+      "has_raw_pink_garnet_block": "2026-03-19 22:06:01 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/building_blocks/pink_garnet": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-19 22:06:01 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/misc/starlight_ashes": {
+    "criteria": {
+      "has_pink_garnet_block": "2026-03-19 22:06:01 -0500"
+    },
+    "done": true
+  },
+  "workmod:recipes/decorations/pink_garnet_block": {
+    "criteria": {
+      "has_pink_garnet": "2026-03-19 22:06:01 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:taiga": "2026-03-19 22:06:03 -0500"
+    },
+    "done": false
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-03-19 22:06:01 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 4671
+}
