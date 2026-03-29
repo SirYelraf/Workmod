@@ -33,3 +33,11 @@
 /effect clear
 /give Player211 workmod:cauliflower
 /give @s workmod:cauliflower
+/gamemode creative
+/give Player670 workmod:pink_garnet_helmet[minecraft:trim={material:"minecraft:diamond",pattern:"minecraft:bolt"}]
+/reload
+/clear
+/give @p workmod:gilded_cleaver
+/summon minecraft:husk 153.84 64.00 -161.27 {NoAI:1b, HandItems[{id:"workmod:gilded_cleaver",Count:1b},{},]}
+//summon minecraft:husk ~ ~ ~ { NoAI:1b, HandItems:[ {id:"workmod:gilded_cleaver",Count:1b}, {} ]}
+/summon minecraft:husk ~ ~ ~ { NoAI:1b, HandItems:[ {id:"workmod:gilded_cleaver",Count:1b}, {} ]}

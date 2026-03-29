@@ -19,7 +19,7 @@ import org.slf4j.Logger;
 
 public class Workmod implements ModInitializer {
     public static final String MOD_ID = "workmod";
-    public static final Logger LOGGER = (Logger) LoggerFactory.getLogger(MOD_ID);
+    public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
     @Override
     public void onInitialize() {
         ModItemGroups.registerItemGroups();
@@ -33,10 +33,9 @@ public class Workmod implements ModInitializer {
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(content -> {
             content.addAfter(Items.NETHERITE_SWORD, ModItems.DIMENSIONAL_BLADE);
+            content.addAfter(ModItems.DIMENSIONAL_BLADE, ModItems.GILDED_CLEAVER);
         });
-        ItemGroupEvents.modifyEntriesEvent(ItemGroups.FUNCTIONAL).register(content -> {
-            content.add( ModItems.POCKET_DIMENSION_KEY);
-        });
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.FUNCTIONAL).register(content -> content.add( ModItems.POCKET_DIMENSION_KEY));
 
 
     }

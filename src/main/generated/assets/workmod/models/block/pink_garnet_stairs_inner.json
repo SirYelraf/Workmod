@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "workmod:block/pink_garnet_block",
-    "side": "workmod:block/pink_garnet_block",
-    "top": "workmod:block/pink_garnet_block"
-  }
-}

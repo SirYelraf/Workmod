@@ -5,6 +5,7 @@ import net.minecraft.component.DataComponentTypes;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
 import net.minecraft.item.ToolMaterial;
+import net.minecraft.item.equipment.EquipmentType;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
@@ -54,8 +55,20 @@ public class ModItems {
     public static final Item DIMENSIONAL_BLADE = registerItem("dimensional_blade",
             settings -> new Item(settings.sword(ToolMaterial.DIAMOND, 10f, -1f).component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)));
 
+    public static final Item GILDED_CLEAVER = registerItem("gilded_cleaver",
+            settings -> new Item(settings.sword(ToolMaterial.DIAMOND, 25f, -1f).component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)));
+
     public static final Item POCKET_DIMENSION_KEY = registerItem("pocket_dimension_key",
             Item:: new);
+
+    public static final Item PINK_GARNET_HELMET = registerItem("pink_garnet_helmet",
+            settings -> new Item(settings.armor(ModArmorMaterial.PINK_GARNET, EquipmentType.HELMET).component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)));
+    public static final Item PINK_GARNET_CHESTPLATE = registerItem("pink_garnet_chestplate",
+            settings -> new Item(settings.armor(ModArmorMaterial.PINK_GARNET, EquipmentType.CHESTPLATE).component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)));
+    public static final Item PINK_GARNET_LEGGINGS = registerItem("pink_garnet_leggings",
+            settings -> new Item(settings.armor(ModArmorMaterial.PINK_GARNET, EquipmentType.LEGGINGS).component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)));
+    public static final Item PINK_GARNET_BOOTS = registerItem("pink_garnet_boots",
+            settings -> new Item(settings.armor(ModArmorMaterial.PINK_GARNET, EquipmentType.BOOTS).component(DataComponentTypes.UNBREAKABLE, Unit.INSTANCE)));
 
 
 
